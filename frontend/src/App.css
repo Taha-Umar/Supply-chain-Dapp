@@ -1,0 +1,78 @@
+.app {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.pageHeader,
+.card {
+  background: #ffffff;
+  border: 1px solid #d7dbe7;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(26, 40, 74, 0.08);
+}
+
+.pageHeader h1 {
+  margin: 0 0 8px;
+  color: #12213a;
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  color: #12213a;
+}
+
+.formGrid {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+textarea,
+button {
+  border: 1px solid #b8c0d7;
+  border-radius: 8px;
+  padding: 10px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  background: #2f65f8;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auditPanel {
+  margin-top: 12px;
+  border: 1px solid #d7dbe7;
+  border-radius: 8px;
+  padding: 12px;
+  background: #f7f9ff;
+}
+
+.auditPanel ol {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.statusBar {
+  text-align: center;
+  color: #1f2f53;
+  font-weight: 600;
+}
